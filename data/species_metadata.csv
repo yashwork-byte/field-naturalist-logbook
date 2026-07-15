@@ -1,0 +1,201 @@
+class_name,common_name,scientific_name,order,family
+001.Black_footed_Albatross,Black footed Albatross,Phoebastria nigripes,Procellariiformes,Diomedeidae
+002.Laysan_Albatross,Laysan Albatross,Phoebastria immutabilis,Procellariiformes,Diomedeidae
+003.Sooty_Albatross,Sooty Albatross,Phoebetria fusca,Procellariiformes,Diomedeidae
+004.Groove_billed_Ani,Groove billed Ani,Crotophaga sulcirostris,Cuculiformes,Cuculidae
+005.Crested_Auklet,Crested Auklet,Aethia cristatella,Charadriiformes,Alcidae
+006.Least_Auklet,Least Auklet,Aethia pusilla,Charadriiformes,Alcidae
+007.Parakeet_Auklet,Parakeet Auklet,Aethia psittacula,Charadriiformes,Alcidae
+008.Rhinoceros_Auklet,Rhinoceros Auklet,Cerorhinca monocerata,Charadriiformes,Alcidae
+009.Brewer_Blackbird,Brewer Blackbird,Euphagus cyanocephalus,Passeriformes,Icteridae
+010.Red_winged_Blackbird,Red winged Blackbird,Agelaius phoeniceus,Passeriformes,Icteridae
+011.Rusty_Blackbird,Rusty Blackbird,Euphagus carolinus,Passeriformes,Icteridae
+012.Yellow_headed_Blackbird,Yellow headed Blackbird,Xanthocephalus xanthocephalus,Passeriformes,Icteridae
+013.Bobolink,Bobolink,Dolichonyx oryzivorus,Passeriformes,Icteridae
+014.Indigo_Bunting,Indigo Bunting,Passerina cyanea,Passeriformes,Cardinalidae
+015.Lazuli_Bunting,Lazuli Bunting,Passerina amoena,Passeriformes,Cardinalidae
+016.Painted_Bunting,Painted Bunting,Passerina ciris,Passeriformes,Cardinalidae
+017.Cardinal,Cardinal,Cardinalis cardinalis,Passeriformes,Cardinalidae
+018.Spotted_Catbird,Spotted Catbird,Ailuroedus maculosus,Passeriformes,Ptilonorhynchidae
+019.Gray_Catbird,Gray Catbird,Dumetella carolinensis,Passeriformes,Mimidae
+020.Yellow_breasted_Chat,Yellow breasted Chat,Icteria virens,Passeriformes,Icteriidae
+021.Eastern_Towhee,Eastern Towhee,Pipilo erythrophthalmus,Passeriformes,Passerellidae
+022.Chuck_will_Widow,Chuck will Widow,Antrostomus carolinensis,Caprimulgiformes,Caprimulgidae
+023.Brandt_Cormorant,Brandt Cormorant,Urile penicillatus,Suliformes,Phalacrocoracidae
+024.Red_faced_Cormorant,Red faced Cormorant,Urile urile,Suliformes,Phalacrocoracidae
+025.Pelagic_Cormorant,Pelagic Cormorant,Urile pelagicus,Suliformes,Phalacrocoracidae
+026.Bronzed_Cowbird,Bronzed Cowbird,Molothrus aeneus,Passeriformes,Icteridae
+027.Shiny_Cowbird,Shiny Cowbird,Molothrus bonariensis,Passeriformes,Icteridae
+028.Brown_Creeper,Brown Creeper,Certhia americana,Passeriformes,Certhiidae
+029.American_Crow,American Crow,Corvus brachyrhynchos,Passeriformes,Corvidae
+030.Fish_Crow,Fish Crow,Corvus ossifragus,Passeriformes,Corvidae
+031.Black_billed_Cuckoo,Black billed Cuckoo,Coccyzus erythropthalmus,Cuculiformes,Cuculidae
+032.Mangrove_Cuckoo,Mangrove Cuckoo,Coccyzus minor,Cuculiformes,Cuculidae
+033.Yellow_billed_Cuckoo,Yellow billed Cuckoo,Coccyzus americanus,Cuculiformes,Cuculidae
+034.Gray_crowned_Rosy_Finch,Gray crowned Rosy Finch,Leucosticte tephrocotis,Passeriformes,Fringillidae
+035.Purple_Finch,Purple Finch,Haemorhous purpureus,Passeriformes,Fringillidae
+036.Northern_Flicker,Northern Flicker,Colaptes auratus,Piciformes,Picidae
+037.Acadian_Flycatcher,Acadian Flycatcher,Empidonax virescens,Passeriformes,Tyrannidae
+038.Great_Crested_Flycatcher,Great Crested Flycatcher,Myiarchus crinitus,Passeriformes,Tyrannidae
+039.Least_Flycatcher,Least Flycatcher,Empidonax minimus,Passeriformes,Tyrannidae
+040.Olive_sided_Flycatcher,Olive sided Flycatcher,Contopus cooperi,Passeriformes,Tyrannidae
+041.Scissor_tailed_Flycatcher,Scissor tailed Flycatcher,Tyrannus forficatus,Passeriformes,Tyrannidae
+042.Vermilion_Flycatcher,Vermilion Flycatcher,Pyrocephalus rubinus,Passeriformes,Tyrannidae
+043.Yellow_bellied_Flycatcher,Yellow bellied Flycatcher,Empidonax flaviventris,Passeriformes,Tyrannidae
+044.Frigatebird,Frigatebird,Fregata magnificens,Suliformes,Fregatidae
+045.Northern_Fulmar,Northern Fulmar,Fulmarus glacialis,Procellariiformes,Procellariidae
+046.Gadwall,Gadwall,Mareca strepera,Anseriformes,Anatidae
+047.American_Goldfinch,American Goldfinch,Spinus tristis,Passeriformes,Fringillidae
+048.European_Goldfinch,European Goldfinch,Carduelis carduelis,Passeriformes,Fringillidae
+049.Boat_tailed_Grackle,Boat tailed Grackle,Quiscalus major,Passeriformes,Icteridae
+050.Eared_Grebe,Eared Grebe,Podiceps nigricollis,Podicipediformes,Podicipedidae
+051.Horned_Grebe,Horned Grebe,Podiceps auritus,Podicipediformes,Podicipedidae
+052.Pied_billed_Grebe,Pied billed Grebe,Podilymbus podiceps,Podicipediformes,Podicipedidae
+053.Western_Grebe,Western Grebe,Aechmophorus occidentalis,Podicipediformes,Podicipedidae
+054.Blue_Grosbeak,Blue Grosbeak,Passerina caerulea,Passeriformes,Cardinalidae
+055.Evening_Grosbeak,Evening Grosbeak,Hesperiphona vespertina,Passeriformes,Fringillidae
+056.Pine_Grosbeak,Pine Grosbeak,Pinicola enucleator,Passeriformes,Fringillidae
+057.Rose_breasted_Grosbeak,Rose breasted Grosbeak,Pheucticus ludovicianus,Passeriformes,Cardinalidae
+058.Pigeon_Guillemot,Pigeon Guillemot,Cepphus columba,Charadriiformes,Alcidae
+059.California_Gull,California Gull,Larus californicus,Charadriiformes,Laridae
+060.Glaucous_winged_Gull,Glaucous winged Gull,Larus glaucescens,Charadriiformes,Laridae
+061.Heermann_Gull,Heermann Gull,Larus heermanni,Charadriiformes,Laridae
+062.Herring_Gull,Herring Gull,Larus smithsonianus,Charadriiformes,Laridae
+063.Ivory_Gull,Ivory Gull,Pagophila eburnea,Charadriiformes,Laridae
+064.Ring_billed_Gull,Ring billed Gull,Larus delawarensis,Charadriiformes,Laridae
+065.Slaty_backed_Gull,Slaty backed Gull,Larus schistisagus,Charadriiformes,Laridae
+066.Western_Gull,Western Gull,Larus occidentalis,Charadriiformes,Laridae
+067.Anna_Hummingbird,Anna Hummingbird,Calypte anna,Apodiformes,Trochilidae
+068.Ruby_throated_Hummingbird,Ruby throated Hummingbird,Archilochus colubris,Apodiformes,Trochilidae
+069.Rufous_Hummingbird,Rufous Hummingbird,Selasphorus rufus,Apodiformes,Trochilidae
+070.Green_Violetear,Green Violetear,Colibri thalassinus,Apodiformes,Trochilidae
+071.Long_tailed_Jaeger,Long tailed Jaeger,Stercorarius longicaudus,Charadriiformes,Stercorariidae
+072.Pomarine_Jaeger,Pomarine Jaeger,Stercorarius pomarinus,Charadriiformes,Stercorariidae
+073.Blue_Jay,Blue Jay,Cyanocitta cristata,Passeriformes,Corvidae
+074.Florida_Jay,Florida Jay,Aphelocoma coerulescens,Passeriformes,Corvidae
+075.Green_Jay,Green Jay,Cyanocorax yncas,Passeriformes,Corvidae
+076.Dark_eyed_Junco,Dark eyed Junco,Junco hyemalis,Passeriformes,Passerellidae
+077.Tropical_Kingbird,Tropical Kingbird,Tyrannus melancholicus,Passeriformes,Tyrannidae
+078.Gray_Kingbird,Gray Kingbird,Tyrannus dominicensis,Passeriformes,Tyrannidae
+079.Belted_Kingfisher,Belted Kingfisher,Megaceryle alcyon,Coraciiformes,Alcedinidae
+080.Green_Kingfisher,Green Kingfisher,Chloroceryle americana,Coraciiformes,Alcedinidae
+081.Pied_Kingfisher,Pied Kingfisher,Ceryle rudis,Coraciiformes,Alcedinidae
+082.Ringed_Kingfisher,Ringed Kingfisher,Megaceryle torquata,Coraciiformes,Alcedinidae
+083.White_breasted_Kingfisher,White breasted Kingfisher,Halcyon smyrnensis,Coraciiformes,Alcedinidae
+084.Red_legged_Kittiwake,Red legged Kittiwake,Rissa brevirostris,Charadriiformes,Laridae
+085.Horned_Lark,Horned Lark,Eremophila alpestris,Passeriformes,Alaudidae
+086.Pacific_Loon,Pacific Loon,Gavia pacifica,Gaviiformes,Gaviidae
+087.Mallard,Mallard,Anas platyrhynchos,Anseriformes,Anatidae
+088.Western_Meadowlark,Western Meadowlark,Sturnella neglecta,Passeriformes,Icteridae
+089.Hooded_Merganser,Hooded Merganser,Lophodytes cucullatus,Anseriformes,Anatidae
+090.Red_breasted_Merganser,Red breasted Merganser,Mergus serrator,Anseriformes,Anatidae
+091.Mockingbird,Mockingbird,Mimus polyglottos,Passeriformes,Mimidae
+092.Nighthawk,Nighthawk,Chordeiles minor,Caprimulgiformes,Caprimulgidae
+093.Clark_Nutcracker,Clark Nutcracker,Nucifraga columbiana,Passeriformes,Corvidae
+094.White_breasted_Nuthatch,White breasted Nuthatch,Sitta carolinensis,Passeriformes,Sittidae
+095.Baltimore_Oriole,Baltimore Oriole,Icterus galbula,Passeriformes,Icteridae
+096.Hooded_Oriole,Hooded Oriole,Icterus cucullatus,Passeriformes,Icteridae
+097.Orchard_Oriole,Orchard Oriole,Icterus spurius,Passeriformes,Icteridae
+098.Scott_Oriole,Scott Oriole,Icterus parisorum,Passeriformes,Icteridae
+099.Ovenbird,Ovenbird,Seiurus aurocapilla,Passeriformes,Parulidae
+100.Brown_Pelican,Brown Pelican,Pelecanus occidentalis,Pelecaniformes,Pelecanidae
+101.White_Pelican,White Pelican,Pelecanus erythrorhynchos,Pelecaniformes,Pelecanidae
+102.Western_Wood_Pewee,Western Wood Pewee,Contopus sordidulus,Passeriformes,Tyrannidae
+103.Sayornis,Sayornis,Sayornis nigricans,Passeriformes,Tyrannidae
+104.American_Pipit,American Pipit,Anthus rubescens,Passeriformes,Motacillidae
+105.Whip_poor_Will,Whip poor Will,Antrostomus vociferus,Caprimulgiformes,Caprimulgidae
+106.Horned_Puffin,Horned Puffin,Fratercula corniculata,Charadriiformes,Alcidae
+107.Common_Raven,Common Raven,Corvus corax,Passeriformes,Corvidae
+108.White_necked_Raven,White necked Raven,Corvus albicollis,Passeriformes,Corvidae
+109.American_Redstart,American Redstart,Setophaga ruticilla,Passeriformes,Parulidae
+110.Geococcyx,Geococcyx,Geococcyx californianus,Cuculiformes,Cuculidae
+111.Loggerhead_Shrike,Loggerhead Shrike,Lanius ludovicianus,Passeriformes,Laniidae
+112.Great_Grey_Shrike,Great Grey Shrike,Lanius excubitor,Passeriformes,Laniidae
+113.Baird_Sparrow,Baird Sparrow,Centronyx bairdii,Passeriformes,Passerellidae
+114.Black_throated_Sparrow,Black throated Sparrow,Amphispiza bilineata,Passeriformes,Passerellidae
+115.Brewer_Sparrow,Brewer Sparrow,Spizella breweri,Passeriformes,Passerellidae
+116.Chipping_Sparrow,Chipping Sparrow,Spizella passerina,Passeriformes,Passerellidae
+117.Clay_colored_Sparrow,Clay colored Sparrow,Spizella pallida,Passeriformes,Passerellidae
+118.House_Sparrow,House Sparrow,Passer domesticus,Passeriformes,Passeridae
+119.Field_Sparrow,Field Sparrow,Spizella pusilla,Passeriformes,Passerellidae
+120.Fox_Sparrow,Fox Sparrow,Passerella iliaca,Passeriformes,Passerellidae
+121.Grasshopper_Sparrow,Grasshopper Sparrow,Ammodramus savannarum,Passeriformes,Passerellidae
+122.Harris_Sparrow,Harris Sparrow,Zonotrichia querula,Passeriformes,Passerellidae
+123.Henslow_Sparrow,Henslow Sparrow,Centronyx henslowii,Passeriformes,Passerellidae
+124.Le_Conte_Sparrow,Le Conte Sparrow,Ammospiza leconteii,Passeriformes,Passerellidae
+125.Lincoln_Sparrow,Lincoln Sparrow,Melospiza lincolnii,Passeriformes,Passerellidae
+126.Nelson_Sharp_tailed_Sparrow,Nelson Sharp tailed Sparrow,Ammospiza nelsoni,Passeriformes,Passerellidae
+127.Savannah_Sparrow,Savannah Sparrow,Passerculus sandwichensis,Passeriformes,Passerellidae
+128.Seaside_Sparrow,Seaside Sparrow,Ammospiza maritima,Passeriformes,Passerellidae
+129.Song_Sparrow,Song Sparrow,Melospiza melodia,Passeriformes,Passerellidae
+130.Tree_Sparrow,Tree Sparrow,Spizelloides arborea,Passeriformes,Passerellidae
+131.Vesper_Sparrow,Vesper Sparrow,Pooecetes gramineus,Passeriformes,Passerellidae
+132.White_crowned_Sparrow,White crowned Sparrow,Zonotrichia leucophrys,Passeriformes,Passerellidae
+133.White_throated_Sparrow,White throated Sparrow,Zonotrichia albicollis,Passeriformes,Passerellidae
+134.Cape_Glossy_Starling,Cape Glossy Starling,Lamprotornis nitens,Passeriformes,Sturnidae
+135.Bank_Swallow,Bank Swallow,Riparia riparia,Passeriformes,Hirundinidae
+136.Barn_Swallow,Barn Swallow,Hirundo rustica,Passeriformes,Hirundinidae
+137.Cliff_Swallow,Cliff Swallow,Petrochelidon pyrrhonota,Passeriformes,Hirundinidae
+138.Tree_Swallow,Tree Swallow,Tachycineta bicolor,Passeriformes,Hirundinidae
+139.Scarlet_Tanager,Scarlet Tanager,Piranga olivacea,Passeriformes,Cardinalidae
+140.Summer_Tanager,Summer Tanager,Piranga rubra,Passeriformes,Cardinalidae
+141.Artic_Tern,Artic Tern,Sterna paradisaea,Charadriiformes,Laridae
+142.Black_Tern,Black Tern,Chlidonias niger,Charadriiformes,Laridae
+143.Caspian_Tern,Caspian Tern,Hydroprogne caspia,Charadriiformes,Laridae
+144.Common_Tern,Common Tern,Sterna hirundo,Charadriiformes,Laridae
+145.Elegant_Tern,Elegant Tern,Thalasseus elegans,Charadriiformes,Laridae
+146.Forsters_Tern,Forsters Tern,Sterna forsteri,Charadriiformes,Laridae
+147.Least_Tern,Least Tern,Sternula antillarum,Charadriiformes,Laridae
+148.Green_tailed_Towhee,Green tailed Towhee,Pipilo chlorurus,Passeriformes,Passerellidae
+149.Brown_Thrasher,Brown Thrasher,Toxostoma rufum,Passeriformes,Mimidae
+150.Sage_Thrasher,Sage Thrasher,Oreoscoptes montanus,Passeriformes,Mimidae
+151.Black_capped_Vireo,Black capped Vireo,Vireo atricapilla,Passeriformes,Vireonidae
+152.Blue_headed_Vireo,Blue headed Vireo,Vireo solitarius,Passeriformes,Vireonidae
+153.Philadelphia_Vireo,Philadelphia Vireo,Vireo philadelphicus,Passeriformes,Vireonidae
+154.Red_eyed_Vireo,Red eyed Vireo,Vireo olivaceus,Passeriformes,Vireonidae
+155.Warbling_Vireo,Warbling Vireo,Vireo gilvus,Passeriformes,Vireonidae
+156.White_eyed_Vireo,White eyed Vireo,Vireo griseus,Passeriformes,Vireonidae
+157.Yellow_throated_Vireo,Yellow throated Vireo,Vireo flavifrons,Passeriformes,Vireonidae
+158.Bay_breasted_Warbler,Bay breasted Warbler,Setophaga castanea,Passeriformes,Parulidae
+159.Black_and_white_Warbler,Black and white Warbler,Mniotilta varia,Passeriformes,Parulidae
+160.Black_throated_Blue_Warbler,Black throated Blue Warbler,Setophaga caerulescens,Passeriformes,Parulidae
+161.Blue_winged_Warbler,Blue winged Warbler,Vermivora cyanoptera,Passeriformes,Parulidae
+162.Canada_Warbler,Canada Warbler,Cardellina canadensis,Passeriformes,Parulidae
+163.Cape_May_Warbler,Cape May Warbler,Setophaga tigrina,Passeriformes,Parulidae
+164.Cerulean_Warbler,Cerulean Warbler,Setophaga cerulea,Passeriformes,Parulidae
+165.Chestnut_sided_Warbler,Chestnut sided Warbler,Setophaga pensylvanica,Passeriformes,Parulidae
+166.Golden_winged_Warbler,Golden winged Warbler,Vermivora chrysoptera,Passeriformes,Parulidae
+167.Hooded_Warbler,Hooded Warbler,Setophaga citrina,Passeriformes,Parulidae
+168.Kentucky_Warbler,Kentucky Warbler,Geothlypis formosa,Passeriformes,Parulidae
+169.Magnolia_Warbler,Magnolia Warbler,Setophaga magnolia,Passeriformes,Parulidae
+170.Mourning_Warbler,Mourning Warbler,Geothlypis philadelphia,Passeriformes,Parulidae
+171.Myrtle_Warbler,Myrtle Warbler,Setophaga coronata,Passeriformes,Parulidae
+172.Nashville_Warbler,Nashville Warbler,Leiothlypis ruficapilla,Passeriformes,Parulidae
+173.Orange_crowned_Warbler,Orange crowned Warbler,Leiothlypis celata,Passeriformes,Parulidae
+174.Palm_Warbler,Palm Warbler,Setophaga palmarum,Passeriformes,Parulidae
+175.Pine_Warbler,Pine Warbler,Setophaga pinus,Passeriformes,Parulidae
+176.Prairie_Warbler,Prairie Warbler,Setophaga discolor,Passeriformes,Parulidae
+177.Prothonotary_Warbler,Prothonotary Warbler,Protonotaria citrea,Passeriformes,Parulidae
+178.Swainson_Warbler,Swainson Warbler,Limnothlypis swainsonii,Passeriformes,Parulidae
+179.Tennessee_Warbler,Tennessee Warbler,Leiothlypis peregrina,Passeriformes,Parulidae
+180.Wilson_Warbler,Wilson Warbler,Cardellina pusilla,Passeriformes,Parulidae
+181.Worm_eating_Warbler,Worm eating Warbler,Helmitheros vermivorum,Passeriformes,Parulidae
+182.Yellow_Warbler,Yellow Warbler,Setophaga petechia,Passeriformes,Parulidae
+183.Northern_Waterthrush,Northern Waterthrush,Parkesia noveboracensis,Passeriformes,Parulidae
+184.Louisiana_Waterthrush,Louisiana Waterthrush,Parkesia motacilla,Passeriformes,Parulidae
+185.Bohemian_Waxwing,Bohemian Waxwing,Bombycilla garrulus,Passeriformes,Bombycillidae
+186.Cedar_Waxwing,Cedar Waxwing,Bombycilla cedrorum,Passeriformes,Bombycillidae
+187.American_Three_toed_Woodpecker,American Three toed Woodpecker,Picoides dorsalis,Piciformes,Picidae
+188.Pileated_Woodpecker,Pileated Woodpecker,Dryocopus pileatus,Piciformes,Picidae
+189.Red_bellied_Woodpecker,Red bellied Woodpecker,Melanerpes carolinus,Piciformes,Picidae
+190.Red_cockaded_Woodpecker,Red cockaded Woodpecker,Leuconotopicus borealis,Piciformes,Picidae
+191.Red_headed_Woodpecker,Red headed Woodpecker,Melanerpes erythrocephalus,Piciformes,Picidae
+192.Downy_Woodpecker,Downy Woodpecker,Dryobates pubescens,Piciformes,Picidae
+193.Bewick_Wren,Bewick Wren,Thryomanes bewickii,Passeriformes,Troglodytidae
+194.Cactus_Wren,Cactus Wren,Campylorhynchus brunneicapillus,Passeriformes,Troglodytidae
+195.Carolina_Wren,Carolina Wren,Thryothorus ludovicianus,Passeriformes,Troglodytidae
+196.House_Wren,House Wren,Troglodytes aedon,Passeriformes,Troglodytidae
+197.Marsh_Wren,Marsh Wren,Cistothorus palustris,Passeriformes,Troglodytidae
+198.Rock_Wren,Rock Wren,Salpinctes obsoletus,Passeriformes,Troglodytidae
+199.Winter_Wren,Winter Wren,Troglodytes hiemalis,Passeriformes,Troglodytidae
+200.Common_Yellowthroat,Common Yellowthroat,Geothlypis trichas,Passeriformes,Parulidae

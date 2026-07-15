@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual env
+.venv/
+
+# Secrets (never commit real tokens)
+.env
+.env.local
+
+# macOS
+.DS_Store

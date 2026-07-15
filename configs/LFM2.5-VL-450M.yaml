@@ -1,0 +1,28 @@
+seed: 23
+
+model_name: LiquidAI/LFM2.5-VL-450M
+cub_archive_url: "https://data.caltech.edu/records/65de6-vp158/files/CUB_200_2011.tgz?download=1"
+
+system_prompt: |
+  You are a field naturalist assistant. Identify the bird in the photo and log the
+  observation by calling the log_observation tool. Choose traits only from observable
+  plumage and structure.
+
+user_instruction: "Identify and log this observation."
+
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+learning_rate: 2.0e-4
+num_train_epochs: 3
+batch_size: 4
+gradient_accumulation_steps: 4
+warmup_ratio: 0.1
+weight_decay: 0.01
+logging_steps: 10
+
+use_wandb: true
+wandb_project: field-logbook

@@ -1,0 +1,6 @@
+spaces
+torch
+torchvision
+transformers>=5.1
+accelerate
+pillow

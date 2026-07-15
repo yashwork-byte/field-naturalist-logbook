@@ -1,0 +1,3 @@
+1 001.Blue_Bird/img1.jpg
+2 001.Blue_Bird/img2.jpg
+3 002.Black_Bird/img3.jpg

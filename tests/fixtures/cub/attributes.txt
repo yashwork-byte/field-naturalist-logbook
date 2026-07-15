@@ -1,0 +1,4 @@
+1 has_primary_color::blue
+2 has_size::small_(5_-_9_in)
+3 has_bill_shape::dagger
+4 has_primary_color::black
